@@ -1,19 +1,19 @@
-:host{
+:host {
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
 }
 
-.control{
+.control {
   margin: 10px;
   display: flex;
   flex-direction: row;
   gap: 1rem;
 }
 
-.control button{
+.control button {
   background-color: transparent;
-  border-color: rgb(255 189 66);
+  border-color: rgb(252, 217, 154);
   border-radius: 5px;
 }
